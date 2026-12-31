@@ -1,0 +1,13 @@
+bin/
+obj/
+.vs/
+*.user
+*.suo
+publish/
+dist/
+release-out/
+release_pack/
+send-to-friends/
+*.zip
+*.exe
+installed.marker
