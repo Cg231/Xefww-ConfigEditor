@@ -1,0 +1,16 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>XefwwConfigEditor</AssemblyName>
+    <RootNamespace>XefwwConfigEditor</RootNamespace>
+    <ApplicationIcon>app_icon.ico</ApplicationIcon>
+    <Version>1.0.0</Version>
+    <Product>Xefww ConfigEditor</Product>
+    <Company>Xefww</Company>
+    <Description>Xefww ConfigEditor - Apex Legends competitive config app</Description>
+  </PropertyGroup>
+</Project>
